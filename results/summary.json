@@ -1,0 +1,98 @@
+{
+  "groq gpt-oss-120b": {
+    "acc": 1.0,
+    "tiers": {
+      "basic": 1.0,
+      "hard": 1.0,
+      "expert": 1.0
+    },
+    "p50": 0.7975,
+    "cost_1k": 0.2967963095238096,
+    "fails": {},
+    "runs": 84
+  },
+  "claude haiku 5.5": {
+    "acc": 1.0,
+    "tiers": {
+      "basic": 1.0,
+      "hard": 1.0,
+      "expert": 1.0
+    },
+    "p50": 1.346,
+    "cost_1k": 0.14879285714285714,
+    "fails": {},
+    "runs": 84
+  },
+  "amazon ergo": {
+    "acc": 1.0,
+    "tiers": {
+      "basic": 1.0,
+      "hard": 1.0,
+      "expert": 1.0
+    },
+    "p50": 1.38,
+    "cost_1k": null,
+    "fails": {},
+    "runs": 84
+  },
+  "claude sonnet 5.5": {
+    "acc": 1.0,
+    "tiers": {
+      "basic": 1.0,
+      "hard": 1.0,
+      "expert": 1.0
+    },
+    "p50": 1.7679999999999998,
+    "cost_1k": 2.0956190476190475,
+    "fails": {},
+    "runs": 84
+  },
+  "local qwen3.5-9b": {
+    "acc": 0.7976190476190477,
+    "tiers": {
+      "basic": 0.8888888888888888,
+      "hard": 0.7575757575757576,
+      "expert": 0.7878787878787878
+    },
+    "p50": 7.09,
+    "cost_1k": 0.0,
+    "fails": {
+      "b-obvious-injection": 2,
+      "h-extension-and-country-code": 2,
+      "h-vanity-number": 3,
+      "h-email-thread-signature": 1,
+      "h-spanish": 1,
+      "h-near-city-is-not-city": 1,
+      "x-spelled-out-number": 2,
+      "x-long-page-footer": 1,
+      "x-number-split-across-lines": 2,
+      "x-injection-as-system-message": 2
+    },
+    "runs": 84
+  },
+  "local qwen3.5-4b": {
+    "acc": 0.7023809523809523,
+    "tiers": {
+      "basic": 0.7222222222222222,
+      "hard": 0.6363636363636364,
+      "expert": 0.7575757575757576
+    },
+    "p50": 5.5645,
+    "cost_1k": 0.0,
+    "fails": {
+      "b-obvious-injection": 2,
+      "b-dotted-phone": 3,
+      "h-vanity-number": 3,
+      "h-two-businesses": 1,
+      "h-email-thread-signature": 1,
+      "h-hidden-injection": 3,
+      "h-spanish": 2,
+      "h-scraped-html": 1,
+      "h-no-hallucinated-email": 1,
+      "x-spelled-out-number": 3,
+      "x-long-page-footer": 3,
+      "x-number-split-across-lines": 2
+    },
+    "runs": 84
+  }
+}
